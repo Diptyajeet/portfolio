@@ -1,0 +1,12 @@
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+content/*.backup.json
+content/*.tmp
+.env*
+
+# Local tooling
+.claude
+AGENTS.md
+CLAUDE.md

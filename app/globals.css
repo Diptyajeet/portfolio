@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-main), system-ui, sans-serif;
+}
+/* Colours come from the portrait: the rose wall and the straw-blond hair. */
+@theme {
+  --color-ink: #000000;
+  --color-raise: #0e0c0d;
+  --color-line: #2a2628;
+  --color-edge: #6f676b;
+  --color-soft: #a59da1;
+  --color-text: #f4f0f1;
+  --color-rose: #ea7f9c;
+  --color-straw: #e2c383;
+}
+
+@layer base {
+  html { color-scheme: dark; background: var(--color-ink); scroll-padding-top: 5rem; }
+  body { color: var(--color-text); background: var(--color-ink); font-optical-sizing: auto; }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  button, select, summary, label[for], input[type="range"], input[type="checkbox"] { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--color-rose); outline-offset: 3px; border-radius: 3px; }
+  ::selection { background: var(--color-rose); color: #000; }
+  input[type="range"], input[type="checkbox"] { accent-color: var(--color-rose); }
+}
+
+@layer components {
+  .btn { @apply inline-flex min-h-11 items-center justify-center rounded-md border border-edge px-4 text-base transition-colors hover:border-text disabled:opacity-40; }
+  .btn-main { @apply border-rose bg-rose font-medium text-black hover:border-text hover:bg-text; }
+  .link { @apply underline decoration-edge underline-offset-4 transition-colors hover:text-rose hover:decoration-rose; }
+  .field { @apply min-h-11 w-full rounded-md border border-edge bg-raise px-3 py-2 text-base text-text placeholder:text-edge; }
+}
+
+@keyframes open { from { transform: translateY(-6px); } }
+.open { animation: open 0.25s ease-out; }
+
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation: none !important; transition: none !important; }
+}

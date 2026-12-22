@@ -1,0 +1,351 @@
+{
+  "profile": {
+    "name": "Diptyajeet Kar",
+    "headline": "I build web applications and management systems, and study AI and machine learning.",
+    "about": "B.Tech Computer Science & Engineering (AI & ML) student with a strong interest in software development, databases and practical problem-solving.",
+    "location": "Kolkata, West Bengal",
+    "email": "diptyajeetkar@gmail.com",
+    "photo": "/photo.png",
+    "resume": "",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Diptyajeet"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/diptyajeet-kar-0232222b8/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/diptya_05/"
+      }
+    ]
+  },
+  "groups": [
+    "Languages",
+    "Frontend",
+    "Backend",
+    "Core subjects",
+    "Tools and cloud"
+  ],
+  "skills": [
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "group": "Languages"
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "group": "Languages"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "group": "Languages"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "group": "Languages"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "group": "Languages"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "group": "Languages"
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "group": "Frontend"
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "group": "Frontend"
+    },
+    {
+      "id": "tailwind",
+      "name": "Tailwind CSS",
+      "group": "Frontend"
+    },
+    {
+      "id": "html5",
+      "name": "HTML5",
+      "group": "Frontend"
+    },
+    {
+      "id": "css3",
+      "name": "CSS3",
+      "group": "Frontend"
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "group": "Backend"
+    },
+    {
+      "id": "express",
+      "name": "Express",
+      "group": "Backend"
+    },
+    {
+      "id": "nestjs",
+      "name": "NestJS",
+      "group": "Backend"
+    },
+    {
+      "id": "fastapi",
+      "name": "FastAPI",
+      "group": "Backend"
+    },
+    {
+      "id": "websockets",
+      "name": "WebSockets",
+      "group": "Backend"
+    },
+    {
+      "id": "dsa",
+      "name": "Data Structures & Algorithms",
+      "group": "Core subjects"
+    },
+    {
+      "id": "os",
+      "name": "Operating Systems",
+      "group": "Core subjects"
+    },
+    {
+      "id": "dbms",
+      "name": "DBMS",
+      "group": "Core subjects"
+    },
+    {
+      "id": "oop",
+      "name": "OOP",
+      "group": "Core subjects"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "group": "Tools and cloud"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "group": "Tools and cloud"
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL",
+      "group": "Tools and cloud"
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "group": "Tools and cloud"
+    },
+    {
+      "id": "aws",
+      "name": "AWS",
+      "group": "Tools and cloud"
+    },
+    {
+      "id": "gcp",
+      "name": "GCP",
+      "group": "Tools and cloud"
+    },
+    {
+      "id": "sap",
+      "name": "SAP",
+      "group": "Tools and cloud"
+    },
+    {
+      "id": "vscode",
+      "name": "VS Code",
+      "group": "Tools and cloud"
+    },
+    {
+      "id": "pycharm",
+      "name": "PyCharm",
+      "group": "Tools and cloud"
+    }
+  ],
+  "work": [
+    {
+      "id": "shop",
+      "kind": "project",
+      "title": "Online shop with AI recommendations",
+      "status": "Ongoing",
+      "summary": "A full-stack store with product browsing, search and filtering, sign-in, a cart, checkout and order management. A recommendation system suggests products from each shopper's preferences and browsing.",
+      "url": "",
+      "demo": "",
+      "skills": []
+    },
+    {
+      "id": "expense-tracker",
+      "kind": "project",
+      "title": "Personal expense tracker with budget advisor",
+      "status": "Ongoing",
+      "summary": "A Java console application that records income and expenses. Its budget advisor compares each month's spending with a budget you set and alerts you about overspending.",
+      "url": "",
+      "demo": "budget",
+      "skills": [
+        "java"
+      ]
+    },
+    {
+      "id": "weather",
+      "kind": "project",
+      "title": "Weather forecast application",
+      "status": "",
+      "summary": "Real-time weather updates through an API integration, built in a team of four.",
+      "url": "",
+      "demo": "",
+      "skills": []
+    },
+    {
+      "id": "portfolio",
+      "kind": "project",
+      "title": "This portfolio",
+      "status": "Ongoing",
+      "summary": "A Next.js site in TypeScript and Tailwind CSS. Skills, projects and certificates come from one content file, edited through a private admin page backed by a Node.js API.",
+      "url": "",
+      "demo": "",
+      "skills": [
+        "typescript",
+        "javascript",
+        "react",
+        "nextjs",
+        "tailwind",
+        "html5",
+        "css3",
+        "nodejs"
+      ]
+    },
+    {
+      "id": "demo-pathfinder",
+      "kind": "demo",
+      "title": "Shortest path finder",
+      "status": "",
+      "summary": "Draw walls, then compare how breadth-first search and A* explore the same grid.",
+      "url": "",
+      "demo": "pathfinder",
+      "skills": [
+        "dsa"
+      ]
+    },
+    {
+      "id": "demo-scheduler",
+      "kind": "demo",
+      "title": "CPU scheduler",
+      "status": "",
+      "summary": "Change the burst times and see how each scheduling policy orders the work and how long processes wait.",
+      "url": "",
+      "demo": "scheduler",
+      "skills": [
+        "os"
+      ]
+    },
+    {
+      "id": "demo-index",
+      "kind": "demo",
+      "title": "Why databases use indexes",
+      "status": "",
+      "summary": "Look up one order among 50,000 and count the rows read with and without an index.",
+      "url": "",
+      "demo": "dbindex",
+      "skills": [
+        "dbms"
+      ]
+    },
+    {
+      "id": "cert-aws",
+      "kind": "certificate",
+      "title": "AWS Cloud Virtual Internship",
+      "status": "Oct 2025 – Dec 2025",
+      "summary": "Eduskills",
+      "url": "",
+      "demo": "",
+      "skills": [
+        "aws"
+      ]
+    },
+    {
+      "id": "cert-gcp",
+      "kind": "certificate",
+      "title": "Google Cloud Platform",
+      "status": "",
+      "summary": "Infosys Springboard",
+      "url": "",
+      "demo": "",
+      "skills": [
+        "gcp"
+      ]
+    },
+    {
+      "id": "cert-java",
+      "kind": "certificate",
+      "title": "Introduction to Java",
+      "status": "",
+      "summary": "NPTEL",
+      "url": "",
+      "demo": "",
+      "skills": [
+        "java"
+      ]
+    },
+    {
+      "id": "cert-aiml",
+      "kind": "certificate",
+      "title": "Artificial Intelligence & Machine Learning",
+      "status": "",
+      "summary": "NPTEL",
+      "url": "",
+      "demo": "",
+      "skills": []
+    },
+    {
+      "id": "cert-nlp",
+      "kind": "certificate",
+      "title": "Natural Language Processing",
+      "status": "",
+      "summary": "NPTEL",
+      "url": "",
+      "demo": "",
+      "skills": []
+    },
+    {
+      "id": "cert-android",
+      "kind": "certificate",
+      "title": "Android Development",
+      "status": "",
+      "summary": "Aptech",
+      "url": "",
+      "demo": "",
+      "skills": []
+    }
+  ],
+  "education": [
+    {
+      "title": "B.Tech, Computer Science & Engineering (AI & ML)",
+      "place": "Narula Institute of Technology",
+      "detail": "2023–2027, CGPA 8.36/10"
+    },
+    {
+      "title": "Class XII",
+      "place": "WBCHSE",
+      "detail": "80.2%"
+    },
+    {
+      "title": "Class X",
+      "place": "WBBSE",
+      "detail": "89%"
+    }
+  ]
+}

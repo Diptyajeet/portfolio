@@ -2,7 +2,9 @@
 
 The personal portfolio of [Diptyajeet Kar](https://github.com/Diptyajeet), a B.Tech Computer Science & Engineering (AI & ML) student. Each skill opens the projects, certificates or live demos that show it in use.
 
-![The portfolio's home page, with the name on the left and a portrait inside a dial of skills on the right](docs/home.jpg)
+**Live site: [diptyajeet-kar.vercel.app](https://diptyajeet-kar.vercel.app)**
+
+[![The portfolio's home page, with the name on the left and a portrait inside a dial of skills on the right](docs/home.jpg)](https://diptyajeet-kar.vercel.app)
 
 ## Features
 
@@ -81,7 +83,7 @@ It then appears in the admin page's "Live demo" list.
 
 ## Deployment
 
-The site runs on any host that supports Next.js. To use [Vercel](https://vercel.com), import this repository and keep the default settings. Each push to `main` then updates the site.
+The live site runs on [Vercel](https://vercel.com), and each push to `main` updates it. To deploy your own copy, import the repository in Vercel and keep the default settings. `vercel.json` sets the framework to Next.js.
 
 ## Contact
 

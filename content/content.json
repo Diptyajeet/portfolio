@@ -178,6 +178,25 @@
   ],
   "work": [
     {
+      "id": "fraud-stream",
+      "kind": "project",
+      "title": "Real-time fraud detection",
+      "status": "",
+      "summary": "Scores simulated card payments as they arrive, using Python, Kafka and an XGBoost model, and gives the main reasons for each one it flags. On six months of test data it caught 97% of fraud, and 56% of its alerts were real fraud. It also warns when new data stops looking like the training data, and has a review website built with FastAPI, React and Tailwind CSS.",
+      "url": "https://github.com/Diptyajeet/fraud-stream",
+      "demo": "",
+      "skills": [
+        "python",
+        "fastapi",
+        "typescript",
+        "react",
+        "tailwind",
+        "dbms",
+        "git",
+        "github"
+      ]
+    },
+    {
       "id": "shop",
       "kind": "project",
       "title": "Tokri, an online shop with AI recommendations",
@@ -213,6 +232,47 @@
         "html5",
         "css3",
         "dbms",
+        "git",
+        "github"
+      ]
+    },
+    {
+      "id": "sovereign",
+      "kind": "project",
+      "title": "Sovereign, a daily fitness app",
+      "status": "Version 1.0",
+      "summary": "A fitness app for the web and Android with daily goals, streaks, guided workouts and a food diary. The web app uses React, Express and SQLite. The Android app works offline and counts steps in the background with a Kotlin service.",
+      "url": "https://github.com/Diptyajeet/sovereign",
+      "demo": "",
+      "skills": [
+        "javascript",
+        "react",
+        "nodejs",
+        "express",
+        "html5",
+        "css3",
+        "dbms",
+        "git",
+        "github"
+      ]
+    },
+    {
+      "id": "college-programs",
+      "kind": "project",
+      "title": "College programs in C, C++ and Python",
+      "status": "",
+      "summary": "Over 300 programs from the B.Tech syllabus, covering data structures, operating systems, networks, databases, object-oriented programming and machine learning. Automated tests compile and run them and compare the output. A practice website lets you read a program, write it yourself, run it and get marks.",
+      "url": "https://github.com/Diptyajeet/college-programs",
+      "demo": "",
+      "skills": [
+        "c",
+        "cpp",
+        "python",
+        "javascript",
+        "dsa",
+        "os",
+        "dbms",
+        "oop",
         "git",
         "github"
       ]

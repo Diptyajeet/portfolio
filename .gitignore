@@ -10,3 +10,4 @@ content/*.tmp
 .claude
 AGENTS.md
 CLAUDE.md
+.vercel

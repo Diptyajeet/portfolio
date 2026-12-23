@@ -61,6 +61,11 @@
       "group": "Languages"
     },
     {
+      "id": "kotlin",
+      "name": "Kotlin",
+      "group": "Languages"
+    },
+    {
       "id": "react",
       "name": "React",
       "group": "Frontend"
@@ -146,6 +151,26 @@
       "group": "Tools and cloud"
     },
     {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "group": "Tools and cloud"
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "group": "Tools and cloud"
+    },
+    {
+      "id": "kafka",
+      "name": "Kafka",
+      "group": "Tools and cloud"
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "group": "Tools and cloud"
+    },
+    {
       "id": "linux",
       "name": "Linux",
       "group": "Tools and cloud"
@@ -182,7 +207,7 @@
       "kind": "project",
       "title": "Real-time fraud detection",
       "status": "",
-      "summary": "Scores simulated card payments as they arrive, using Python, Kafka and an XGBoost model, and gives the main reasons for each one it flags. On six months of test data it caught 97% of fraud, and 56% of its alerts were real fraud. It also warns when new data stops looking like the training data, and has a review website built with FastAPI, React and Tailwind CSS.",
+      "summary": "Scores simulated card payments as they arrive, using Python, Kafka and an XGBoost model, and gives the main reasons for each one it flags. Redis keeps each card’s recent history, PostgreSQL stores the results, and Docker starts the whole system. On six months of test data it caught 97% of fraud, and 56% of its alerts were real fraud. It also warns when new data stops looking like the training data, and has a review website built with FastAPI, React and Tailwind CSS.",
       "url": "https://github.com/Diptyajeet/fraud-stream",
       "demo": "",
       "skills": [
@@ -193,7 +218,11 @@
         "tailwind",
         "dbms",
         "git",
-        "github"
+        "github",
+        "postgresql",
+        "redis",
+        "kafka",
+        "docker"
       ]
     },
     {
@@ -253,7 +282,8 @@
         "css3",
         "dbms",
         "git",
-        "github"
+        "github",
+        "kotlin"
       ]
     },
     {

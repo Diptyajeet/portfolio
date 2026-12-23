@@ -180,23 +180,41 @@
     {
       "id": "shop",
       "kind": "project",
-      "title": "Online shop with AI recommendations",
+      "title": "Tokri, an online shop with AI recommendations",
       "status": "Ongoing",
-      "summary": "A full-stack store with product browsing, search and filtering, sign-in, a cart, checkout and order management. A recommendation system suggests products from each shopper's preferences and browsing.",
-      "url": "",
+      "summary": "A full-stack store built with React, Express and SQLite. Its recommendation engine, written from scratch, combines product similarity, similar shoppers and popularity, and gives a reason for each pick. It also has plain-language search, delivery slots, a simulated checkout and an admin panel, with API tests run on GitHub Actions.",
+      "url": "https://github.com/Diptyajeet/tokri-ai-ecommerce",
       "demo": "",
-      "skills": []
+      "skills": [
+        "javascript",
+        "react",
+        "nodejs",
+        "express",
+        "html5",
+        "css3",
+        "dbms",
+        "git",
+        "github"
+      ]
     },
     {
       "id": "expense-tracker",
       "kind": "project",
       "title": "Personal expense tracker with budget advisor",
       "status": "Ongoing",
-      "summary": "A Java console application that records income and expenses. Its budget advisor compares each month's spending with a budget you set and alerts you about overspending.",
-      "url": "",
+      "summary": "A web app and a console app that share one SQLite database, built with Python, FastAPI, React and TypeScript. The budget advisor warns about overspending, forecasts the month-end total and suggests a safe daily amount. It also reads entries such as “250 lunch yesterday”, imports bank statements and updates open pages live.",
+      "url": "https://github.com/Diptyajeet/personal-expense-tracker",
       "demo": "budget",
       "skills": [
-        "java"
+        "python",
+        "fastapi",
+        "typescript",
+        "react",
+        "html5",
+        "css3",
+        "dbms",
+        "git",
+        "github"
       ]
     },
     {
@@ -215,7 +233,7 @@
       "title": "This portfolio",
       "status": "Ongoing",
       "summary": "A Next.js site in TypeScript and Tailwind CSS. Skills, projects and certificates come from one content file, edited through a private admin page backed by a Node.js API.",
-      "url": "",
+      "url": "https://github.com/Diptyajeet/portfolio",
       "demo": "",
       "skills": [
         "typescript",
@@ -225,7 +243,9 @@
         "tailwind",
         "html5",
         "css3",
-        "nodejs"
+        "nodejs",
+        "git",
+        "github"
       ]
     },
     {

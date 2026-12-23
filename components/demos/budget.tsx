@@ -16,7 +16,7 @@ export function BudgetAdvisor() {
   const advice =
     over > 0
       ? `You are ${rupees(over)} over budget. ${most >= over ? `Spending ${rupees(over)} less on ${top.toLowerCase()} would bring you back.` : `${top} is your largest cost, but you will need to cut more than one category.`}`
-      : used >= 85
+      : used >= 80
         ? `You have used ${used}% of your budget, with ${rupees(-over)} left. ${top} is your largest cost.`
         : `You are within budget, with ${rupees(-over)} left.`;
 
